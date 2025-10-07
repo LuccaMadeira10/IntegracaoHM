@@ -1,0 +1,67 @@
+:root {
+  --frequencia: #126ae2;
+  --nota: #126ae2;
+  --prova: #126ae2;
+}
+
+/* Cartão básico do componente */
+.comp-aula {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px 18px 10px;
+  margin: 16px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  /* CORRETO: A cor do texto não é mais fixa aqui. Ele herdará a cor global. */
+}
+
+.titulo_aula {
+  font-weight: 700;
+  font-size: 15px;
+  padding: 0 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 6px;
+}
+
+.p {
+  margin: 0 5px 10px;
+  font-size: 13px;
+  /* Mantém o texto secundário (Local e Horário) escuro para contraste no fundo claro do card */
+  color: #2b2b2b; 
+}
+
+.lables {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Chips */
+.lable-prova,
+.lable-frequencia,
+.lable-nota {
+  background-color: var(--prova);
+  padding: 7px 15px;
+  margin-bottom: 10px;
+  border-radius: 500px;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.lable-frequencia {
+  background-color: var(--frequencia);
+}
+
+.lable-nota {
+  background-color: var(--nota);
+}
+
+.p_lable {
+  font-size: 13px;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
